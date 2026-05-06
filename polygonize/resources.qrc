@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/polygonize" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
